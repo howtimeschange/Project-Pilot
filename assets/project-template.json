@@ -1,0 +1,57 @@
+{
+  "name": "项目名称",
+  "version": "1.0.0",
+  "description": "项目描述",
+  "start_date": "2026-02-11",
+  "target_date": "2026-04-11",
+  "status": "active",
+  "phases": [
+    {
+      "id": "phase-1",
+      "name": "第一阶段 - 基础搭建",
+      "description": "搭建项目基础架构",
+      "status": "pending",
+      "start_date": "2026-02-11",
+      "target_date": "2026-02-25",
+      "milestones": ["m-001", "m-002"]
+    },
+    {
+      "id": "phase-2",
+      "name": "第二阶段 - 核心功能",
+      "description": "实现核心功能",
+      "status": "pending",
+      "start_date": "2026-02-26",
+      "target_date": "2026-03-15",
+      "milestones": ["m-003", "m-004"]
+    },
+    {
+      "id": "phase-3",
+      "name": "第三阶段 - 优化完善",
+      "description": "优化性能和用户体验",
+      "status": "pending",
+      "start_date": "2026-03-16",
+      "target_date": "2026-04-01",
+      "milestones": ["m-005"]
+    },
+    {
+      "id": "phase-4",
+      "name": "第四阶段 - 发布上线",
+      "description": "测试和发布",
+      "status": "pending",
+      "start_date": "2026-04-02",
+      "target_date": "2026-04-11",
+      "milestones": ["m-006"]
+    }
+  ],
+  "current_milestone": null,
+  "quality_gates": [
+    "code_review",
+    "test_coverage",
+    "docs_complete",
+    "acceptance_criteria"
+  ],
+  "total_sessions": 0,
+  "completed_sessions": 0,
+  "risks": [],
+  "notes": ""
+}

@@ -1,0 +1,39 @@
+{
+  "id": "m-XXX",
+  "name": "里程碑名称",
+  "description": "里程碑描述",
+  "phase": "phase-X",
+  "status": "pending",
+  "priority": "P0",
+  "start_date": null,
+  "completion_date": null,
+  "definition_of_done": [
+    "完成条件 1",
+    "完成条件 2",
+    "完成条件 3"
+  ],
+  "acceptance_criteria": [
+    "验收标准 1",
+    "验收标准 2",
+    "验收标准 3"
+  ],
+  "deliverables": [
+    "交付物 1",
+    "交付物 2"
+  ],
+  "estimated_hours": 16,
+  "actual_hours": 0,
+  "tasks_completed": 0,
+  "tasks_total": 3,
+  "risks": [
+    {
+      "description": "风险描述",
+      "impact": "high",
+      "probability": "medium",
+      "mitigation": "缓解措施"
+    }
+  ],
+  "dependencies": [],
+  "quality_gates_passed": [],
+  "notes": ""
+}
